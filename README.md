@@ -17,5 +17,5 @@ This repository contains the computational pipeline used to evaluate how perfluo
 - **RDKit**: 3D ligand structure generation and energy minimization
 - **AutoDock Vina**: Molecular docking simulation engine
 - **OpenBabel**: File format conversions and partial charge assignments
-- **SciPy**: Independent two-sample T-test calculations
+- **SciPy**: Independent two sample T-test calculations
 - **Matplotlib**: Data visualization and plotting
